@@ -1,0 +1,28 @@
+# Compiled
+*.class
+*.jar
+out/
+bin/
+build/
+target/
+dist/
+
+# IntelliJ
+.idea/
+*.iml
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# Eclipse
+.settings/
+.classpath
+.project
+
+# Config sensible
+config.properties
+db.properties
+*.env
